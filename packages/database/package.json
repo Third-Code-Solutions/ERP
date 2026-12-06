@@ -17,13 +17,13 @@
   },
   "dependencies": {
     "@third-code-erp/shared-types": "workspace:*",
-    "drizzle-orm": "^0.45.2",
+    "drizzle-orm": "^0.45.4",
     "postgres": "^3.4.5"
   },
   "devDependencies": {
     "@third-code-erp/config": "workspace:*",
     "@types/node": "^22.0.0",
-    "drizzle-kit": "^0.30.5",
+    "drizzle-kit": "^0.31.11",
     "typescript": "^5.7.2",
     "vitest": "^4.1.12"
   }
