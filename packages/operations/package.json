@@ -13,7 +13,7 @@
   "dependencies": {
     "@third-code-erp/database": "workspace:*",
     "@third-code-erp/shared-types": "workspace:*",
-    "drizzle-orm": "^0.45.2",
+    "drizzle-orm": "^0.45.4",
     "zod": "^3.25.76"
   },
   "devDependencies": {
